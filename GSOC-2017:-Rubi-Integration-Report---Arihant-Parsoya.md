@@ -23,5 +23,5 @@ The module so far is not really usable due to its high loading time and dependen
 * Code generation of rules. In my opinion, it is important to complete the test suit of rubi. Code generation can be done after that.
 
 ## References
-* Weekly blog link: [https://parsoyaarihant.github.io/blog/](https://parsoyaarihant.github.io/blog/)
 * Link to pull request: [https://github.com/sympy/sympy/pull/12978](https://github.com/sympy/sympy/pull/12978)
+* Weekly blog link: [https://parsoyaarihant.github.io/blog/](https://parsoyaarihant.github.io/blog/)
