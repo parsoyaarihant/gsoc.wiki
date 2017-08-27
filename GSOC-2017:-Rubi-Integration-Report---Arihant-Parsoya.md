@@ -22,6 +22,7 @@ The module so far is not really usable due to its high loading time and dependen
 
 * Testing all the rules. There are thousands of tests in Rubi test suit. All the tests should be tested properly. I have done majority of tests in `linear_products`. Testing takes lot of time since Rubi takes time to load. Every failure needs to be investigated individually. For debugging purposes, Francesco helped us create `get_matching_rule_definition` function which helps us identify the rule which is getting matched. 
 * Code generation of rules. In my opinion, it is important to complete the test suit of Rubi. Code generation can be done after that.
+* Adding support for Piecewise functions.
 
 ## Post GSoC
 I plan to continue working with SymPy to help it grow by adding more functionalities. I may even apply again in a future year to implement some other thing in SymPy, or maybe apply as a mentor for SymPy to help someone else improve it.
