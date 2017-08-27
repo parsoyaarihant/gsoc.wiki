@@ -15,6 +15,7 @@ We decided to implement the module only for Python3.6 using MatchPy hoping that 
 * Utility functions
 * Python parser for rules written in Mathematica. 
 * Added rules in MatchPy's `ManyToOneReplacer`.
+The work done could not be merged since it has dependency on MatchPy and is not fully tested.
 
 ### Future Work
 The module so far is not really usable due to its high loading time and dependency on MatchPy. In my opinion, to add Rubi to SymPy, we need to implement MatchPy capabilities into SymPy(along with code generation) so SymPy doesn't have dependency on MatchPy. There is some work left in the current module which could not be completed since they require longer time than available: 
