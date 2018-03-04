@@ -1,9 +1,17 @@
 = Project Abstract =
-
+Extension of Processing API to Python by making p5py library.
 
 = Project Description =
 
-Rule based integration (Rubi) consists of ~10,000 transformation rules which have been tabulated since last two centuries. CAS can match the integrand with the right rule to directly solve the integration without using general integration algorithms. Adding Rubi to SymPy can be very helpful to SymPy's integration module since it frees developers of algorithms from having to worry about the annoying and trivial problems and the special cases, and instead focus on the genuinely hard and interesting problems. Rubi rules are designed such that it always result in simpler expressions, which is helpful to SymPy users.
+Processing is created by artist for artists. 
+
+Adding new functionality to a Python library is easier because it makes the existing code much more readable which allows any newbie to contribute to the library without having to put much effort in understanding the code. This is why I believe that p5py library has lot of potential to grow in the future.
+
+Processing has existed primarily in Java and JavaScript programming languages. Python is easier to code and read relative to other programming languages. This is one of the reasons for the popularity of Python programming language. The number of python developers have [https://stackoverflow.blog/2017/09/06/incredible-growth-python/ increased significantly] in recent years.
+
+[[https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/09/growth_major_languages-1-1024x878.png]]
+
+Python is the perfect platform for Processing because based on my personal experience, I found that most artists are not programmers. But they are very much interested to learn programming and want to use technology to create art. Python being simpler to learn and understand, will help artists to be to create art without having to learn in depth programming as compared to other programming languages. 
 
 = Development Process = 
 
@@ -63,6 +71,8 @@ email: parsoyaarihant@gmail.com
 
 github username: [https://github.com/parsoyaarihant parsoyaarihant]
 
+Portfolio: https://parsoyaarihant.github.io
+
 Blog: https://parsoyaarihant.github.io/blog
 
 Time Zone: IST (UTC +5:30)
@@ -71,17 +81,16 @@ Time Zone: IST (UTC +5:30)
 
 I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am interested in physics and computer science. I work on macOS Sierra with Atom as my primary text editor. I use Atom over other editors because availability of vast number of packages which can be used to personalise my workflow
 
-. I want to help others solve problems using SymPy effortlessly by making its integration module faster and easier to use. I started using Python when I was working on an image processing project using openCV. I like Python for its user intuitive API and large community which is readily available for help. I have been using Git for over a year now to contribute towards SymPy and other programming projects based on openCV and data analysis.
-
 == Programming Experience ==
 
-I have been programming in Python since the last two years and I have garnered a good amount of knowledge. I use Python mostly for data analysis in my projects. Python has powerful libraries and good documentation which help any beginner implement ideas easily. I began using SymPy around a year ago to recheck my calculations and solve problems with tedious hand calculations. This helped improve my productivity in learning courses. I used <code>Singularity Functions</code> module extensively while I was taking Solid Mechanics course. Singularity functionsodule was helpful because it gave all the relevant parameters I needed(such as slope, deviation, etc).
+I have been programming in python for about 3 years. I have successfully completed my Google Summer of Code 2017 under The Python Foundation in which I developed Rule Based Integration Library for SymPy. 
 
-I like building new things and tinkering with ideas. I have created things like scrumtracker, open source gaming website, etc. I also participate in coding hackathons very frequently. My team secured 3rd position in Kandy.io hackathon where we built online medical checkup system.
+I started using Processing in 2015 when I was developing a game. Processing was my initial inspiration to learn programming because it I was able to apply my creative skills to use. I have always been keen to create applications which are interactive and responsive to the user and Processing allowed me to do just that. I have also used P5.js. I have used P5.js in my website portfolio to make animated patterns. I also contributed to P5.js
+library's 3D module. 
 
 = Contributions =
 
-I started contributing to SymPy in May 2015. I already had some exposure to open source since I used it extensively for my coding projects. When I submitted my first PR to SymPy, the community was very encouraging and that is when I realised that being a part of SymPy community would be one of the best opportunity to improve myself as a  programmer and solve real world problems.
+I started contributing to Processing 2015. 
 
 Here is the list of my contributions in chronological order:
 
