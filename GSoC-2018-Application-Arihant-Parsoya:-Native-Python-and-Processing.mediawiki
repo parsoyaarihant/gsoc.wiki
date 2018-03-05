@@ -94,16 +94,14 @@ I started contributing to Processing in 2015.
 
 Here is the list of my contributions in chronological order:
 == Contribution to p5py ==
-* ('''Open''') <code>Removed pyglet.window.get_platform()</code>[https://github.com/p5py/p5/pull/35 #35]
+* ('''Open''') <code>Removed pyglet.window.get_platform()</code>[https://github.com/p5py/p5/pull/35 #35] Solves issues in Mac machines. There appears to be some issues in Linux machines, with help from other users in the community, I believe this issue can be fixed. I thing we need to get help from pyglet community regarding pyglet in out library since the existing pyglet documentation is not updated and we might be at risk of using wrong API which might be completely get removed in the future. 
 * ('''Open''') <code>Replaced @ with np.dot()</code>[https://github.com/p5py/p5/pull/22 #22]
-* ('''Open''') <code>Set range limit on mouse_x and mouse_y values</code>[https://github.com/p5py/p5/pull/17 #17]
+* ('''Open''') <code>Set range limit on mouse_x and mouse_y values</code>[https://github.com/p5py/p5/pull/17 #17] This fixes issues [https://github.com/p5py/p5/issues/16 #16] which returned negative <code>mouse_x</code> and <code>mouse_y</code> values. This is PR merged in development branch and will be added to the main code later.
 
 == Contribution to P5.js ==
-* ('''Merged''') <code>Implemented curves</code>[https://github.com/processing/p5.js/pull/1213 #1213]
-* ('''Merged''') <code>Implemented bezier from updated webgl-geometry refractor</code>[https://github.com/processing/p5.js/pull/1211 #1211]
+* ('''Merged''') <code>Implemented curves</code>[https://github.com/processing/p5.js/pull/1213 #1213] Implemented Catmull–Rom spline as <code>curve(x1, y1, z1, x2, y2, z2, x3, y3, z3, x4, y4, z4)</code> in P5.js 3D mode.
+* ('''Merged''') <code>Implemented bezier from updated webgl-geometry refractor</code>[https://github.com/processing/p5.js/pull/1211 #1211] Implemented <code>bezier(x1, y1, z1, x2, y2, z2, x3, y3, z3, x4, y4, z4)</code> functionality in P5.js 3D mode.
 * ('''Closed''') <code>Issue #906 - mixing vertex() and curveVertex()</code>[https://github.com/processing/p5.js/pull/1185 #1185]
-
-Issues reported in P5.js
 
 = How do I fit in? =
 
