@@ -90,14 +90,20 @@ library's 3D module.
 
 = Contributions =
 
-I started contributing to Processing 2015. 
+I started contributing to Processing in 2015. 
 
 Here is the list of my contributions in chronological order:
+== Contribution to p5py ==
+* ('''Open''') <code>Removed pyglet.window.get_platform()</code>[https://github.com/p5py/p5/pull/35 #35]
+* ('''Open''') <code>Replaced @ with np.dot()</code>[https://github.com/p5py/p5/pull/22 #22]
+* ('''Open''') <code>Set range limit on mouse_x and mouse_y values</code>[https://github.com/p5py/p5/pull/17 #17]
 
-* ('''Open''') <code>Improved pattern matching for is_Pow patterns</code>[https://github.com/sympy/sympy/pull/12396 #12396]
-* ('''Merged''') <code>Improved manual integrate for manualintegrate(x**y, x)</code> [https://github.com/sympy/sympy/pull/12253 #12253]
+== Contribution to P5.js ==
+* ('''Merged''') <code>Implemented curves</code>[https://github.com/processing/p5.js/pull/1213 #1213]
+* ('''Merged''') <code>Implemented bezier from updated webgl-geometry refractor</code>[https://github.com/processing/p5.js/pull/1211 #1211]
+* ('''Closed''') <code>Issue #906 - mixing vertex() and curveVertex()</code>[https://github.com/processing/p5.js/pull/1185 #1185]
 
-== Issues Reported ==
+Issues reported in P5.js
 
 = How do I fit in? =
 
