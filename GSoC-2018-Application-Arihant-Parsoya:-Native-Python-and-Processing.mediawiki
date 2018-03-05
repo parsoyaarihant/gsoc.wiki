@@ -79,7 +79,7 @@ Time Zone: IST (UTC +5:30)
 
 == Personal Background ==
 
-I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am interested in physics and computer science. I work on macOS Sierra with Atom as my primary text editor. I use Atom over other editors because availability of vast number of packages which can be used to personalise my workflow
+I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am interested in physics and computer science. I work on MacOS High Sierra with Atom as my primary text editor. I use Atom over other editors because availability of vast number of packages which can be used to personalise my workflow
 
 == Programming Experience ==
 
@@ -105,9 +105,6 @@ Here is the list of my contributions in chronological order:
 
 = How do I fit in? =
 
-I have been working with SymPy for around a year now. I have been reading about pattern matching algorithms for mathematical expressions through books(such as 'The Mathematica Book' which discusses working of pattern matcher in Mathematica) and research papers to come up with better ideas on implementation of pattern matcher. I am comfortable in using Mathics(open source clone of Mathematica) and have been reading their code to understand how their pattern matching works. I also asked few questions about its source code on their mailing list.
-
-I have worked out my ideas for subset of rules and implemented them in gists([[implementation|https://gist.github.com/parsoyaarihant/447934dece0b2fba924f5d1e76499c4b]], [https://gist.github.com/parsoyaarihant/12fb3d977bcba3180afcf987e6468fac decision tree]) to have better understanding of implementation. This helped me to understand the algorithm used by <code>manualintegrate</code> and how to add Rubi to it.
 
 
 = Notes =
