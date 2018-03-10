@@ -24,11 +24,29 @@ Abhik Pal has implemented most of the important APIs during his GSoC. There are 
 * Shape
 
 == Documentation ==
+I will add documentation for the existing API using Sphinx on the [https://p5py.github.io p5py website]
+Abhik Pal has already added few documentation examples in [https://github.com/p5py/p5-examples p5-examples] repository. I will import those examples and add additional documentation for existing examples. I will change the website template as it currently looks very basic. I am thinking of using a template similar to [https://seaborn.pydata.org/index.html Seaborn].
 
-== Test Suit for p5py Library ==
-When I first contributed to p5py, I immediately realised that there is no test suit which can validate the changes made during commits. Due to interdependencies in the modules, change in one module can effect the result of another module. Hence it is important to add tests for each module to make sure that all the test cases pass when a change is made.
+I plan to categorize the website in the following categories:
 
-I plan to add the test suit for existing APIs and the new APIs that I will be implementing.
+* Home
+* Getting Started
+* API reference
+* Tutorials
+* Gallery
+* Contribute
+
+=== Getting Started === 
+Basic tutorial on how to run the first sketch using p5py. I will guide the user on how to download the sketch and run through some basic examples.
+
+=== API reference === 
+Documentation of all APIs in p5py with their examples. The user will be able to see all the available API and how to use them with examples.
+
+=== Tutorial ===
+Step by step guide to make a large p5py sketch. This will help the users to how different APIs can be used together.
+
+=== Gallery ===
+Showcasing sketches made by artists and other developers. D3.js has very large number of graphs in their [https://github.com/d3/d3/wiki/Gallery gallery] whose code is readily accessible. Since I myself worked a lot in D3.js, I found the D3.js gallery very helpful to get ideas for visualisations. I believe adding gallery to p5py will also do the same. It will help new users to realise the potential of p5py.
 
 = Timeline =
 
