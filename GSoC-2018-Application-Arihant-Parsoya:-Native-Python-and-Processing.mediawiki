@@ -78,7 +78,6 @@ class line_chart():
     def display(self, x, y):
     # displays line chart at (x, y)
         ...
-   ...
 
 >>> X # numpy array containing X coordinate of data.
 >>> Y # numpy array containing Y coordinate of data.
@@ -91,11 +90,21 @@ class line_chart():
 My vacations will start from 11th May. I will start working on the library as soon as my vacations start so I have buffer period before end of GSoC. I plan to use my community bonding period to finalise the implementation plan with my mentor.
 
 ''' Community bonding period '''
-* Upadte p5py website template and add relevant documentation.
+* Upadte p5py website template documentation.
+* Fix UNIX related issues.
+
+''' Week 1 '''
+* Add documentation for <code>2d primitives</code>, <code>attributes</code> and <curves>.
 * 
 
-''' Week 1 (30 May - 5 June) '''
+''' Week 2 '''
+* Add documentation for <code>vertex</code>, 
 
+''' Week 3 '''
+* 
+
+''' Week 4 '''
+* 
 
 
 
