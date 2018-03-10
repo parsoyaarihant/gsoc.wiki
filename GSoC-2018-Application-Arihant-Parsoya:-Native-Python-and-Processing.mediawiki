@@ -41,6 +41,18 @@ Basic tutorial on how to run the first sketch using p5py. I will guide the user 
 === API reference === 
 Documentation of all APIs in p5py with their examples. The user will be able to see all the available API and how to use them with examples.
 
+Based on p5.js website reference, I have divided the documentation into the following parts:
+* Structure
+* Environment
+* Shape
+* Transform
+* Math
+* Constants
+* Color
+* Data
+* Typography
+* Events
+
 === Tutorial ===
 Step by step guide to make a large p5py sketch. This will help the users to how different APIs can be used together. I plan to add some tutorials for data visualization using p5py since p5py can be very useful for real time data visualization.
 
