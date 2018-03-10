@@ -1,15 +1,23 @@
 = Project Abstract =
-Extension of Processing API to Python by making p5py library.
+p5py is Python version of Processing. The aim of this project is to complete the missing functionalities in p5py and bring it on par with Processing API.
 
 = Project Description =
 
-Adding new functionality to a Python library is easier because it makes the existing code much more readable which allows any newbie to contribute to the library without having to put much effort in understanding the code. This is why I believe that p5py library has lot of potential to grow in the future.
-
-Processing has existed primarily in Java and JavaScript programming languages. Python is easier to code and read relative to other programming languages. This is one of the reasons for the popularity of Python programming language. The number of python developers have [https://stackoverflow.blog/2017/09/06/incredible-growth-python/ increased significantly] in recent years.
+Python is easier to code and read relative to other programming languages. This is one of the reasons for the popularity of Python programming language. The number of python developers have [https://stackoverflow.blog/2017/09/06/incredible-growth-python/ increased significantly] in recent years.
 
 [[https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/09/growth_major_languages-1-1024x878.png]]
 
 Python is the perfect platform for Processing because based on my personal experience, I found that most artists are not programmers. But they are very much interested to learn programming and want to use technology to create art. Python being simpler to learn and understand, will help artists to be to create art without having to learn in depth programming as compared to other programming languages. 
+
+Adding new functionality to a Python library is easier because it makes the existing code much more readable which allows any newbie to contribute to the library without having to put much effort in understanding the code. This is why I believe that p5py library has lot of potential to grow in the future.
+
+Python being famous for data analysis, I plan to implement data visualization API in p5py which can be used to plot data similar to D3.js and use interactive functionalities of p5py.
+
+I will focus on the following during the project:
+* Fix p5py sketch issues in UNIX systems.
+* Add documentation for the existing API on p5py website.
+* Implement missing APIs such as <code>PImage</code>, <code>Text</code> and <code>PShape</code>
+* Start development of data visualization functionalities in p5py.
 
 = Development Process = 
 
@@ -106,19 +114,36 @@ My vacations will start from 11th May. I will start working on the library as so
 * Fix UNIX related issues.
 
 ''' Week 1 '''
-* Add documentation for <code>2d primitives</code>, <code>attributes</code> and <curves>.
-* 
+* Add documentation for <code>Structure</code>, <code>Environment</code> and <code>Shape</code>.
+* Fix bugs related to UNIX systems and test the sketches on all other Operating systems.
 
 ''' Week 2 '''
-* Add documentation for <code>vertex</code>, 
+* Add documentation for <code>Transform</code>, <code>Math</code> and <code>Constants</code>.
+* Implement textures for images.
 
 ''' Week 3 '''
-* 
+* Add documentation for <code>Color</code>, <code>Data</code> and <code>Shape</code>.
+* Complete implementation of images with documentation.
 
 ''' Week 4 '''
-* 
+* Add documentation for <code>Typography</code> and <code>Events</code>.
+* Add support for fonts.
 
+''' Week 5 '''
+* Add documentation for <code>Typography</code> and <code>Events</code>.
+* Complete adding support for Fonts.
 
+''' Week 6 and 7 '''
+* Add support for PShape
+
+''' Week 8 '''
+* Add support for REPL.
+
+''' Week 9 and 10 '''
+* Add support for data visualization classes such as <code>Axis</code>, <code>line_chart</code> and <code>bar_chart</code>
+
+''' Week 11 and 12 '''
+* Buffer Period
 
 = About Me =
 
@@ -140,11 +165,9 @@ Time Zone: IST (UTC +5:30)
 
 == Personal Background ==
 
-I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am interested in physics and computer science. I work on MacOS High Sierra with Atom as my primary text editor. I use Atom over other editors because availability of vast number of packages which can be used to personalise my workflow
+I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am interested in Human Computer Interaction and Data Visualization. 
 
-== Programming Experience ==
-
-I have been programming in Python for about 3 years. I have successfully completed my Google Summer of Code 2017 under The Python Foundation in which I developed Rule Based Integration Library for SymPy. 
+I have been programming in Python for about 3 years. I have successfully completed my Google Summer of Code 2017 under The Python Foundation during which I developed Rule Based Integration Library for SymPy. 
 
 I started using Processing in 2015 when I was developing a game. Processing was my initial inspiration to learn programming because it I was able to apply my creative skills to use. I have always been keen to create applications which are interactive and responsive to the user and Processing allowed me to do just that. I have also used P5.js. I have used P5.js in my website portfolio to make animated patterns. I also contributed to P5.js
 library's 3D module. 
