@@ -42,19 +42,26 @@ Basic tutorial on how to run the first sketch using p5py. I will guide the user 
 Documentation of all APIs in p5py with their examples. The user will be able to see all the available API and how to use them with examples.
 
 === Tutorial ===
-Step by step guide to make a large p5py sketch. This will help the users to how different APIs can be used together.
+Step by step guide to make a large p5py sketch. This will help the users to how different APIs can be used together. I plan to add some tutorials for data visualization using p5py since p5py can be very useful for real time data visualization.
 
 === Gallery ===
 Showcasing sketches made by artists and other developers. D3.js has very large number of graphs in their [https://github.com/d3/d3/wiki/Gallery gallery] whose code is readily accessible. Since I myself worked a lot in D3.js, I found the D3.js gallery very helpful to get ideas for visualisations. I believe adding gallery to p5py will also do the same. It will help new users to realise the potential of p5py.
+
+== Data Visualization ==
+Python as powerful data analysis libraries but data visualization in python is still lagging behind. p5py can be powerful tool for data visualization in Python for people who use python for data analysis. There already exist libraries such seaborn and matplotlib. However their graphs lack interactivity and real time plotting. Real time can be very helpful while processing real time data from cloud or from sensors like Arduino. I plan to make a new module on p5py to add D3.js like functionality in python. This can be a complete gsoc project in itself but I will restrict myself to create basic charts such as line charts and bar charts for now. 
+
+
 
 = Timeline =
 
 My vacations will start from 11th May. I will start working on the library as soon as my vacations start so I have buffer period before end of GSoC. I plan to use my community bonding period to finalise the implementation plan with my mentor.
 
 ''' Community bonding period '''
-
+* Upadte p5py website template and add relevant documentation.
+* 
 
 ''' Week 1 (30 May - 5 June) '''
+
 
 
 
