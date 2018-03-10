@@ -26,7 +26,9 @@ Abhik Pal has implemented most of the important APIs during his GSoC. There are 
 == Documentation ==
 
 == Test Suit for p5py Library ==
+When I first contributed to p5py, I immediately realised that there is no test suit which can validate the changes made during commits. Due to interdependencies in the modules, change in one module can effect the result of another module. Hence it is important to add tests for each module to make sure that all the test cases pass when a change is made.
 
+I plan to add the test suit for existing APIs and the new APIs that I will be implementing.
 
 = Timeline =
 
