@@ -18,7 +18,6 @@ p5py sketches does not work smoothly in UNIX systems. This has been a long exist
 
 == Improvements to API ==
 Abhik Pal has implemented most of the important APIs during his GSoC. There are few important APIs left to implement: 
-
 * Text
 * Images
 * Shape
