@@ -17,11 +17,16 @@ Python is the perfect platform for Processing because based on my personal exper
 p5py sketches does not work smoothly in UNIX systems. This has been a long existing issue since 2017. I contacted the <code>pyglet</code> community regarding this issue and they told that some of their API is depreciated. However the depreciated API still shows up in their documentations page. Its is possible that we might have to re-write the backend using <code>PyQt</code> but I believe that its possible to fix this issue by contacting the <code>pyglet</code> community. With help of <code>Pyglet</code> community, I have fixed this issue in my UNIX machine and it works as expected. However there are some issues in Linux systems as [https://github.com/p5py/p5/pull/35#issuecomment-369238889 Abhik Pal] pointed out. I believe this can be fixed with collaboration with <code>pyglet</code> community and with people in Processing community who use different operating systems.
 
 == Improvements to API ==
-Abhik Pal has completed most of 
+Abhik Pal has implemented most of the important APIs during his GSoC. There are few important APIs left to implement: 
+
+* Text
+* Images
+* Shape
 
 == Documentation ==
 
 == Test Suit for p5py Library ==
+
 
 = Timeline =
 
