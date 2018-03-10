@@ -53,12 +53,13 @@ Python as powerful data analysis libraries but data visualization in python is s
 Proposed API for axis:
 ```python
 class axis()
-   def __new__(self, domain=None, range=None, font_size=10, font_family="Ariel", ticks=10, orient="left"):
-   # creates an axis object
+    def __new__(self, domain=None, range=None, font_size=10, font_family="Ariel", ticks=10, orient="left"):
+    # creates an axis object
+        ...
 
-   def display(self, x, y);
-   # displays the axis on canvas at position (x, y)
-   ...
+    def display(self, x, y);
+    # displays the axis on canvas at position (x, y)
+        ...
 
 >>> X_axis = axis(10, 10, [0, 10], [0, 1], orient="botton")
 >>> X_axis.display(100, 100) # displays the X_axis at (100, 100)
@@ -72,14 +73,17 @@ class line_chart():
         # Create X axis
         self.x_axis = axis(X, width, orient="bottom")
         self.y_axis = axis(Y, height, orient="left")
+        ...
+
     def display(self, x, y):
     # displays line chart at (x, y)
+        ...
    ...
 
-X # numpy array containing X coordinate of data.
-Y # numpy array containing Y coordinate of data.
-chart = line_chart(X, Y, 200, 200) # creates line chart of width=200 and height=200
-chart.display(100, 100) # display the chart at (100, 100) location
+>>> X # numpy array containing X coordinate of data.
+>>> Y # numpy array containing Y coordinate of data.
+>>> chart = line_chart(X, Y, 200, 200) # creates line chart of width=200 and height=200
+>>> chart.display(100, 100) # display the chart at (100, 100) location
 ```
 
 = Timeline =
