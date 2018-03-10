@@ -107,7 +107,9 @@ class line_chart():
 
 = Timeline =
 
-My vacations will start from 11th May. I will start working on the library as soon as my vacations start so I have buffer period before end of GSoC. I plan to use my community bonding period to finalise the implementation plan with my mentor.
+My vacations will start from 11th May. I will start working on the library as soon as my vacations start so I have buffer period before end of GSoC. I plan to use my community bonding period to finalise the implementation plan with my mentor. 
+
+I have planned to work parallely on documentation and API implementation for beginning years. I will use last two weeks as buffer periods to fix possible bugs and make up for some lags.
 
 ''' Community bonding period '''
 * Upadte p5py website template documentation.
