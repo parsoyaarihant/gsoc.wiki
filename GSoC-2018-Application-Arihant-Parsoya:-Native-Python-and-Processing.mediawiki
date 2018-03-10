@@ -105,7 +105,9 @@ Here is the list of my contributions in chronological order:
 * ('''Closed''') <code>Issue #906 - mixing vertex() and curveVertex()</code>[https://github.com/processing/p5.js/pull/1185 #1185]
 
 = How do I fit in? =
+I have been contributing to p5py for about 4 months and I have good understanding about the project code. I have good exposure to Processing APIs as I have been using them since 3 years for various projects
 
+I am proficient in python as I have completed my previous GSoC under The Python Foundation for SymPy Library. I hope to continue contributing to the project in the future and build additional functionalities in p5py.
 
 = Notes =
 
