@@ -50,7 +50,37 @@ Showcasing sketches made by artists and other developers. D3.js has very large n
 == Data Visualization ==
 Python as powerful data analysis libraries but data visualization in python is still lagging behind. p5py can be powerful tool for data visualization in Python for people who use python for data analysis. There already exist libraries such seaborn and matplotlib. However their graphs lack interactivity and real time plotting. Real time can be very helpful while processing real time data from cloud or from sensors like Arduino. I plan to make a new module on p5py to add D3.js like functionality in python. This can be a complete gsoc project in itself but I will restrict myself to create basic charts such as line charts and bar charts for now. 
 
+Proposed API for axis:
+```python
+class axis()
+   def __new__(self, domain=None, range=None, font_size=10, font_family="Ariel", ticks=10, orient="left"):
+   # creates an axis object
 
+   def display(self, x, y);
+   # displays the axis on canvas at position (x, y)
+   ...
+
+>>> X_axis = axis(10, 10, [0, 10], [0, 1], orient="botton")
+>>> X_axis.display(100, 100) # displays the X_axis at (100, 100)
+```
+
+Proposed API for Line Chart
+``` python
+class line_chart():
+    def __new__(self, X, Y, width, hight):
+    # Creates a line chart object
+        # Create X axis
+        self.x_axis = axis(X, width, orient="bottom")
+        self.y_axis = axis(Y, height, orient="left")
+    def display(self, x, y):
+    # displays line chart at (x, y)
+   ...
+
+X # numpy array containing X coordinate of data.
+Y # numpy array containing Y coordinate of data.
+chart = line_chart(X, Y, 200, 200) # creates line chart of width=200 and height=200
+chart.display(100, 100) # display the chart at (100, 100) location
+```
 
 = Timeline =
 
