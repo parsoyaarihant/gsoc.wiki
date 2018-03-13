@@ -181,7 +181,7 @@ I started contributing to p5py in December 2017. I already had good programming 
 Here is the list of my contributions in chronological order:
 
 == Contribution to p5py ==
-* ('''Open''')<code> raise ValueError when Magnitude of Vector is 0 </code>[https://github.com/p5py/p5/pull/38 #38]
+* ('''Open''')<code> raise ValueError when Magnitude of Vector is 0 </code>[https://github.com/p5py/p5/pull/38 #38] This is PR merged in development branch and will be added to the main code later.
 * ('''Open''') <code>Removed pyglet.window.get_platform()</code>[https://github.com/p5py/p5/pull/35 #35] Solves issues in Mac machines. There appears to be some issues in Linux machines, with help from other users in the community, I believe this issue can be fixed. I thing we need to get help from pyglet community regarding pyglet in out library since the existing pyglet documentation is not updated and we might be at risk of using wrong API which might be completely get removed in the future. 
 * ('''Open''') <code>Replaced @ with np.dot()</code>[https://github.com/p5py/p5/pull/22 #22]
 * ('''Open''') <code>Set range limit on mouse_x and mouse_y values</code>[https://github.com/p5py/p5/pull/17 #17] This fixes issues [https://github.com/p5py/p5/issues/16 #16] which returned negative <code>mouse_x</code> and <code>mouse_y</code> values. This is PR merged in development branch and will be added to the main code later.
