@@ -64,7 +64,7 @@ glEnable(GL_TEXTURE_2D)
 List of methods to be implemented in <code>PImage</code> class:	
 * <code>loadPixels()</code> Loads the pixel data for the image into its pixels[] array
 * <code>updatePixels()</code> Updates the image with the data in its pixels[] array
-* <code>resize( </code> Changes the size of an image to a new width and height
+* <code>resize()</code> Changes the size of an image to a new width and height
 * <code>get()</code> Reads the color of any pixel or grabs a rectangle of pixels
 * <code>set()</code> writes a color to any pixel or writes an image into another
 * <code>mask()</code> Masks part of an image with another image as an alpha channel
@@ -72,7 +72,6 @@ List of methods to be implemented in <code>PImage</code> class:
 * <code>copy()</code> Copies the entire image
 * <code>blend()</code> Copies a pixel or rectangle of pixels using different blending modes
 * <code>save()</code> Saves the image to a TIFF, TARGA, PNG, or JPEG file
-
 
 === Text ===
 === Shape ===
