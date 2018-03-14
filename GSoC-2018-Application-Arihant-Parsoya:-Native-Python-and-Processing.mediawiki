@@ -25,13 +25,15 @@ I will focus on the following during the project:
 p5py sketches does not work smoothly in UNIX systems. This has been a long existing issue since 2017. I contacted the <code>pyglet</code> community regarding this issue and they told that some of their API is depreciated. However the depreciated API still shows up in their documentations page. Its is possible that we might have to re-write the backend using <code>PyQt</code> but I believe that its possible to fix this issue by contacting the <code>pyglet</code> community. With help of <code>Pyglet</code> community, I have fixed this issue in my UNIX machine and it works as expected. However there are some issues in Linux systems as [https://github.com/p5py/p5/pull/35#issuecomment-369238889 Abhik Pal] pointed out. I believe this can be fixed with collaboration with <code>pyglet</code> community and with people in Processing community who use different operating systems.
 
 == Improvements to API ==
-Abhik Pal has implemented most of the important APIs during his GSoC. There are few important APIs left to implement: 
+Abhik Pal has implemented most of the important APIs during his GSoC. There are few important APIs left to implement. 
 
-=== PImage ===
+=== Image ===
 
+Implementation of <code>PImage</code> class. 
 
-```python 
-# Loading Image Texture
+''' Converting image to textures '''
+
+```python
 textureSurface = pyglet.image.load(filename)
 width = textureSurface.get_width()
 height = textureSurface.get_height()
@@ -44,8 +46,9 @@ glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA, width, height, 0, GL_RGBA, GL_UNSIGNED_B
 return ID
 ```
 
-```python 
-# Rendering Texture in a rectangle
+''' Rendering the extracted textures on a rectangle '''
+
+```python
 glEnable(GL_TEXTURE_2D)
         glBindTexture(GL_TEXTURE_2D, self.rubik_id)
         glBegin(GL_QUADS)
@@ -58,8 +61,21 @@ glEnable(GL_TEXTURE_2D)
         glEnd()
 ```
 
-* Text
-* Shape
+List of methods to be implemented in <code>PImage</code> class:	
+* <code>loadPixels()</code> Loads the pixel data for the image into its pixels[] array
+* <code>updatePixels()</code> Updates the image with the data in its pixels[] array
+* <code>resize( </code> Changes the size of an image to a new width and height
+* <code>get()</code> Reads the color of any pixel or grabs a rectangle of pixels
+* <code>set()</code> writes a color to any pixel or writes an image into another
+* <code>mask()</code> Masks part of an image with another image as an alpha channel
+* <code>filter()</code> Converts the image to grayscale or black and white
+* <code>copy()</code> Copies the entire image
+* <code>blend()</code> Copies a pixel or rectangle of pixels using different blending modes
+* <code>save()</code> Saves the image to a TIFF, TARGA, PNG, or JPEG file
+
+
+=== Text ===
+=== Shape ===
 
 == Documentation ==
 I will add documentation for the existing API using Sphinx on the [https://p5py.github.io p5py website]
@@ -234,3 +250,4 @@ I don't have any commitments during summer and I am going to work 40 hours per w
 = Relevant Discussions and References =
 * [https://abhikpal.github.io/blog/2017/08/27/p5-google-summer-of-code-progress-report Abhik Pals GSoC Blog]
 * [https://docs.google.com/spreadsheets/d/1kFdCCZfsZJ1BB84zwK0Q4CP2GZavBVxGdVjhQUG5Hpw/edit#gid=1305185601 GSoC 2017 API Progress]
+* [https://processing.org/reference/PImage.html Processing PImage API reference]
