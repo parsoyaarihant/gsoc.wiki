@@ -49,16 +49,16 @@ return ID
 ''' Rendering the extracted textures on a rectangle '''
 
 ```python
-glEnable(GL_TEXTURE_2D)
-        glBindTexture(GL_TEXTURE_2D, self.rubik_id)
-        glBegin(GL_QUADS)
-
-        for face in self.faces:
-            for i,v in enumerate(face):
-                glTexCoord2fv(self.texcoord[i])
-                glVertex3fv(self.vertices[v -1])
-
-        glEnd()
+glBegin(GL_QUADS)
+glTexCoord2f(0.0, 0.0)
+glVertex2f(-1.0, -1.0)
+glTexCoord2f(1.0, 0.0)
+glVertex2f(1.0, -1.0)
+glTexCoord2f(1.0, 1.0)
+glVertex2f(1.0,  1.0)
+glTexCoord2f(0.0, 1.0)
+glVertex2f(-1.0,  1.0)
+glEnd()
 ```
 
 List of methods to be implemented in <code>PImage</code> class:	
