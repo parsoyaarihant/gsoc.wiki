@@ -8,7 +8,7 @@
 * Time Zone: IST (UTC +5:30)
 
 ## Project Abstract
-The aim of this project is to make P5.py ready for public use by completing the APIs to make it on par with Processing and P5.js. Examples and tutorials for the modules will be added to make it more accessible to the Python community. Apart from adding new APIs, I will also focus on fixing the existing issues in P5.py and add test suit to the library which will help in keeping the library stable as it grows further in the future.
+The aim of this project is to make P5.py ready for public use by completing the APIs to make it on par with Processing and P5.js. Examples and tutorials for the modules will be added to make it more accessible to the Python community. Apart from adding new APIs, I will also focus on fixing the existing issues in P5.py and add test suit to the library which will help in keeping the library stable as it grows in the future.
 
 ## 1. Project Description
 The aim of this project is to complete P5.py features and make it more accessible to Python community. Python is the perfect platform for Processing because based on my personal experience, I found that most artists are not programmers. But they are very much interested to learn to programming and want to use technology to create art. Python being simpler to learn and understand will help artists to create art without being skilled in programming compared to other programming languages. 
@@ -25,10 +25,10 @@ P5.py does not have examples for APIs like P5.js. Having examples for existing A
 
 The existing [tutorials](https://p5.readthedocs.io/en/latest/tutorials/index.html) for P5.js are very elaborate and useful. I will import more tutorials from the [Processing](https://processing.org/tutorials/) website which will make it easier for new users to setup and learn concepts used in Processing.
 
-I would also propose to change the template for the Sphinx theme currently used for online documentation. I would suggest for a more [cleaner theme](https://sphinx-themes.org/html/sphinx-press-theme/press/index.html) than currently used.
+I also propose to change the template for the Sphinx theme currently used for online documentation. I would suggest for a more [cleaner theme](https://sphinx-themes.org/html/sphinx-press-theme/press/index.html) than currently used.
 
 ### 1.2 Complete the Typography module
-Abhik Pal in his 2018 GSoC work, implemented initial functionalities for the `Font` class. Currently only TrueType (tff) and Bitmap fonts are supported. I intend to complete his work on fonts by adding support for more font extensions i.e OpenType(otf), SVG, Web Open Type Format(woff, woff2). Apart from adding support for new font extensions, I will add support for the following APIs which are already present in p5.js:
+Abhik Pal in his 2018 GSoC work, implemented initial functionalities for the `Font` class. Currently only TrueType (tff) and Bitmap fonts are supported. Due to the ineffeciency of the current `Font` class, it will be rewritten. I intend to complete Abhik's work on fonts by adding support for more font extensions i.e OpenType(otf), SVG, Web Open Type Format(woff, woff2). Apart from adding support for new font extensions, I will add support for the following APIs which are already present in p5.js:
 
 1. `textAlign(horizAlign, [vertAlign])`: Control horizontal alignment and baseline of the text
 2. `textLeading(leading)`: To set the spacing beween the the lines of text
@@ -211,45 +211,50 @@ I have planned the project to work parallel on documentation (i.e. adding tutori
 
 **Week 1**
 * Add examples for `Shape` module
-* Begin adding support for OpenGL 3D mode class
+* Improve `PShape` class to support `beginShape()`, `endShape()`, `beginContour()` and `endContour()` methods. 
 
 **Week 2**
 * Add examples for `Input/Output` module
-* Improve `PShape` class to support `beginShape()`, `endShape()`, `beginContour()` and `endContour()` methods. 
+* Add support for `strokeWeight`, `strokeJoin` and `strokeCap` methods in `PShape` class.
 
 **Week 3**
 * Add examples for `Transform` module
-* Add support for `strokeWeight`, `strokeJoin` and `strokeCap` methods in `PShape` class.
+* Add support for SVGs in `PShape` class
 
 **Week 4**
 * Add examples for `Color` module
-* Add support for SVGs in `PShape` class
+* Continue working to add support for SVGs in `PShape` class
 
 **Week 5**
 * Add examples for `Image` module
-* Implementing 3D transformation functions and camera
-* Implement 3D primitive shapes (plane, box, sphere) and curves (bezier and cubic curve in 3D)
+* Implement 3D renderer
 
 **Week 6**
-* Import tutorials [`Interactivity`](https://processing.org/tutorials/interactivity/) and [`Coordinate System and Shapes`](https://processing.org/tutorials/drawing) from Processing.
+* Import tutorials [`Interactivity`](https://processing.org/tutorials/interactivity/) and [`Coordinate System and Shapes`](https://processing.org/tutorials/drawing) from Processing
+* Continue working on 3D renderer
 
 **Week 7**
-* Import tutorials [`Typography`](https://processing.org/tutorials/typography) and [`Strings and Drawing Text`](https://processing.org/tutorials/text) from Processing.
+* Import tutorials [`Typography`](https://processing.org/tutorials/typography) and [`Strings and Drawing Text`](https://processing.org/tutorials/text) from Processing
+* Setup the test suit in P5.py
+* Add test suit for `Environment` and `Shape` modules.
+* Implementing 3D transformation functions and camera
 
 **Week 8**
-* Import tutorials [`Arrays`](https://processing.org/tutorials/arrays) and [`Images and Pixels`](https://processing.org/tutorials/pixels) from Processing.
-* Add test suit for `Environment` and `Shape` modules.
+* Import tutorials [`Arrays`](https://processing.org/tutorials/arrays) and [`Images and Pixels`](https://processing.org/tutorials/pixels) from Processing
+* Add test suit for `Input/Output` , `Transform` and `Color` modules
+* Implement 3D primitive shapes (plane, box, sphere) and curves (bezier and cubic curve in 3D)
 
 **Week 9**
-* Import tutorials [`Curves`](https://processing.org/tutorials/curves) and [`2D Transformations`](https://processing.org/tutorials/transform2d) from Processing.
-* Add test suit for `Input/Output` , `Transform` and `Color` modules
+* Import tutorials [`Curves`](https://processing.org/tutorials/curves) and [`2D Transformations`](https://processing.org/tutorials/transform2d) from Processing
+* Add test suit for `Image`, `Typography` and `3D` module
+* Implement different lighting models and light sources in 3D renderer
 
 **Week 10**
-* Import tutorials [`PShape`](https://processing.org/tutorials/pshape) and [`Data`](https://processing.org/tutorials/data) from Processing.
-* Add test suit for `Image`, `Typography` and `3D` module.
+* Import tutorials [`PShape`](https://processing.org/tutorials/pshape) and [`Data`](https://processing.org/tutorials/data) from Processing
+* Bug Fixing Period: Work on possible bugs associated with the new implementations and the ones already posted on github repository
 
 **Week 11**
-* Import tutorials [`Trigonometry Primer`](https://processing.org/tutorials/trig) and [`Render Techniques`](https://processing.org/tutorials/rendering) from Processing.
+* Import tutorials [`Trigonometry Primer`](https://processing.org/tutorials/trig) and [`Render Techniques`](https://processing.org/tutorials/rendering) from Processing
 * Bug Fixing Period: Work on possible bugs associated with the new implementations and the ones already posted on github repository
 
 **Week 12**
